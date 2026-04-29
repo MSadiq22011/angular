@@ -1,0 +1,26 @@
+<h2>
+    Patient Details
+</h2>
+
+<div *ngIf="pateint" >
+
+    <p><strong>Name:</strong>{{pateint.name}}</p>
+    <br>
+    <p><strong>Patient ID:</strong>{{pateint.patientId}}</p>
+    <br>
+    <p><strong>Ward:</strong>{{pateint.ward}}</p>
+    <br>
+    <p><strong>Age :</strong>{{pateint.age}}</p>
+    <br>
+    <p><strong>Admission Date:</strong>{{pateint.admissionDate}}</p>
+    <br>
+    <p><strong>Condition:</strong>{{pateint.condition}}</p>
+    <br>
+    <p><strong>Contact Number:</strong>{{pateint.contactNumber}}</p>
+    <br>
+
+    <button (click)="goBack()" >
+        Back
+    </button>
+
+</div>

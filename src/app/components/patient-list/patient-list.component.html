@@ -1,0 +1,173 @@
+<h2>
+    Patient List
+</h2>
+
+<div 
+    class="pipe-part" >
+    <!-- SortField -->
+    <label for="sortfield">Sort By : </label>
+    &nbsp;&nbsp;&nbsp;
+    <select name="sortfield" id="sortfield" [(ngModel)]="sortField" >
+        <option value="name">Default</option>
+        <option value="patientId">Pateint ID</option>
+        <option value="ward">Ward</option>
+        <option value="age">Age</option>
+        <option value="admissionDate">Admission Date</option>
+        <option value="condition">Condition</option>
+        <option value="contactNumber">Contact</option>
+    </select>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+    <!-- sortOrder -->
+    <label for="sortOrder">Sort Order  : </label>
+    &nbsp;&nbsp;&nbsp;
+    <select name="sortOrder" id="sortOrder" [(ngModel)]="sortOrder" >
+        <option value="asc">Ascending</option>
+        <option value="desc">Descending</option>
+    </select>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+
+    <!-- sortOrder -->
+    <label for="selectedWard">Select Ward  : </label>
+    &nbsp;&nbsp;&nbsp;
+    <select name="selectedWard" id="selectedWard" [(ngModel)]="selectedWard" >
+        <option value="All">All</option>
+        <option value="ICU">ICU</option>
+        <option value="General">General</option>
+        <option value="Ortho">Ortho</option>
+    </select>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+    <!-- Search -->
+    <label for="search">Search:</label>
+    &nbsp;&nbsp;&nbsp;
+    <input type="text" [(ngModel)]="searchTerm" placeholder="Search by Name or PID">
+    
+
+
+    
+
+
+</div>
+<br>
+<br>
+<hr>
+<br>
+
+<table>
+    <th>
+        <strong>Name</strong>
+    </th>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+    <th>
+        <strong>
+            Patient ID
+        </strong>
+    </th>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+    <th>
+        <strong>
+            Ward
+        </strong>
+    </th>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <th>
+        <strong>
+            Age
+        </strong>
+    </th>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <th>
+        <strong>
+            Admission Date
+        </strong>
+    </th>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <th>
+        <strong>
+            Condition
+        </strong>
+    </th>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <th>
+        <strong>
+            Contact Number
+        </strong>
+    </th>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <th>
+        <strong>
+            Action
+        </strong>
+    </th>
+
+    <br>
+
+    <tr
+       *ngFor="let pat of patients|filterByWard:selectedWard|search:searchTerm|sort:sortField:sortOrder" >
+
+       <td>
+        {{pat.name}}
+        <br>
+       </td>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <td>
+        {{pat.patientId}}
+        <br>
+       </td>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <td>
+        {{pat.ward}}
+        <br>
+       </td>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <td>
+        {{pat.age}}
+        <br>
+       </td>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <td>
+        {{pat.admissionDate}}
+        <br>
+       </td>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <td>
+        {{pat.condition}}
+        <br>
+       </td>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <td>
+        {{pat.contactNumber}}
+        <br>
+       </td>
+       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+       <td>
+        <button (click)="editForm(pat.id)"     >
+            Edit
+        </button>
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        <button (click)="deletePatient(pat.id)" >
+            Delete
+        </button>
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        <button (click)="goView(pat.id)" > 
+            View 
+        </button>
+        <br>
+       </td>
+
+    </tr>
+</table>
+<hr>
+<button (click)="addPatient()" >
+    Add Patient
+</button>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<a [routerLink]="['/patient-dashboard']" routerLinkActive="router-link-active"  >Patient Analytics</a>
+
+
+<hr>

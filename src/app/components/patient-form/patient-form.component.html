@@ -1,0 +1,196 @@
+<h2>
+    Add Patient
+</h2>
+
+
+<div>
+
+    <form [formGroup]="patientForm" (ngSubmit)="addPatient()">
+
+        <!-- Name -->
+        <label for="name">Name:</label>
+        <br>
+        <input 
+            type="text"
+            name="name"
+            id="name"
+            formControlName="name"
+            required
+        >
+        <!-- Error Check -->
+        <span
+           *ngIf="patientForm.get('name').touched && patientForm.get('name').invalid" >
+           <p 
+            *ngIf="patientForm.get('name').errors?.['required']" 
+            style="color:red" 
+            >
+            Name is Required
+           </p>
+        </span>
+        <br>
+        <br>
+
+
+        <!-- Patient ID -->
+        <label for="patientId">Patient ID:</label>
+        <br>
+        <input 
+            type="text"
+            name="patientId"
+            id="patientId"
+            formControlName="patientId"
+            required
+        >
+        <!-- Error Check -->
+        <span
+           *ngIf="patientForm.get('patientId').touched && patientForm.get('patientId').invalid" >
+           <p 
+            *ngIf="patientForm.get('patientId').errors?.['required']" 
+            style="color:red" 
+            >
+            Patient ID is Required
+           </p>
+           <p
+            *ngIf="!patientForm.get('patientId').errors?.['required'] &&patientForm.get('patientId').errors?.['pattern']"
+            style="color:red" >
+           Patient ID Must be in Format 'PT012'
+           </p>
+        </span>
+        <br>
+        <br>
+
+
+        <!-- Ward -->
+        <label for="ward">Ward:</label>
+        <br>
+        <input 
+            type="text"
+            name="ward"
+            id="ward"
+            formControlName="ward"
+            required
+        >
+        <!-- Error Check -->
+        <span
+           *ngIf="patientForm.get('ward').touched && patientForm.get('ward').invalid" >
+           <p 
+            *ngIf="patientForm.get('ward').errors?.['required']" 
+            style="color:red" 
+            >
+            Ward  is Required
+           </p>
+        </span>
+        <br>
+        <br>
+
+
+        <!-- age -->
+        <label for="age">Age:</label>
+        <br>
+        <input 
+            type="number"
+            name="age"
+            id="age"
+            formControlName="age"
+            required
+        >
+        <!-- Error Check -->
+        <span
+           *ngIf="patientForm.get('age').touched && patientForm.get('age').invalid" >
+           <p 
+            *ngIf="patientForm.get('age').errors?.['required']" 
+            style="color:red" 
+            >
+            Age  is Required
+           </p>
+        </span>
+        <br>
+        <br>
+        <!-- admissionDate -->
+        <label for="admissionDate">Date of Admission:</label>
+        <br>
+        <input 
+            type="date"
+            name="admissionDate"
+            id="admissionDate"
+            formControlName="admissionDate"
+            required
+        >
+        <!-- Error Check -->
+        <span
+           *ngIf="patientForm.get('admissionDate').touched && patientForm.get('admissionDate').invalid" >
+           <p 
+            *ngIf="patientForm.get('admissionDate').errors?.['required']" 
+            style="color:red" 
+            >
+            Date  is Required
+           </p>
+        
+           <p
+            *ngIf="!patientForm.get('admissionDate').errors?.['required'] && patientForm.get('admissionDate').errors?.['dateExceeds']" 
+            style="color:red"    
+            >
+            Date Must be *Before Today
+           </p>
+        </span>
+        <br>
+        <br>
+
+        <!-- condition -->
+        <label for="condition">Condition:</label>
+        <br>
+        <select 
+            name="condition"
+            id="condition"
+            formControlName="condition"
+            required
+            >
+            <option value="Critical">Critical</option>
+            <option value="Stable">Stable</option>
+            <option value="Recovering">Recovering</option>
+        </select>
+        <!-- Error Check -->
+
+        <span *ngIf="patientForm.get('condition').touched && patientForm.get('condition').invalid" >
+           <p  *ngIf="patientForm.get('condition').errors?.['required']"  style="color:red" >
+            Condtion  is Required
+           </p>
+        </span>
+        <br>
+        <br>
+
+        <!-- contactNumber -->
+        <label for="contactNumber">Contact Number:</label>
+        <br>
+        <input 
+            type="text"
+            name="contactNumber"
+            id="contactNumber"
+            formControlName="contactNumber"
+            required
+        >
+        <!-- Error Check -->
+        <span
+           *ngIf="patientForm.get('contactNumber').touched && patientForm.get('contactNumber').invalid" >
+           <p 
+            *ngIf="patientForm.get('contactNumber').errors?.['required']" 
+            style="color:red" 
+            >
+            Contact Number  is Required
+           </p>
+
+           <p
+                *ngIf="!patientForm.get('contactNumber').errors?.['required'] && patientForm.get('contactNumber').errors?.['pattern'] " 
+                >
+            Contact Number Must be Number And 10 Digits!    
+           </p>
+        </span>
+        <br>
+        <br>
+
+        <button
+           [disabled]="patientForm.invalid" >
+            Submit
+        </button>
+    </form>
+</div>

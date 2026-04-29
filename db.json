@@ -1,0 +1,215 @@
+{
+  "patients": [
+    {
+      "id": "16",
+      "name": "Ramesh Gupta",
+      "patientId": "PT001",
+      "ward": "ICU",
+      "age": 55,
+      "admissionDate": "2024-01-10",
+      "condition": "Critical",
+      "contactNumber": "9876543210"
+    },
+    {
+      "id": "17",
+      "name": "Sunita Verma",
+      "patientId": "PT002",
+      "ward": "General",
+      "age": 34,
+      "admissionDate": "2024-02-14",
+      "condition": "Stable",
+      "contactNumber": "9123456780"
+    },
+    {
+      "id": "18",
+      "name": "Arjun Singh",
+      "patientId": "PT003",
+      "ward": "Ortho",
+      "age": 45,
+      "admissionDate": "2024-03-05",
+      "condition": "Recovering",
+      "contactNumber": "9988776655"
+    },
+    {
+      "id": "19",
+      "name": "Meena Joshi",
+      "patientId": "PT004",
+      "ward": "ICU",
+      "age": 67,
+      "admissionDate": "2024-03-20",
+      "condition": "Critical",
+      "contactNumber": "9871234560"
+    },
+    {
+      "id": "20",
+      "name": "Vikram Nair",
+      "patientId": "PT005",
+      "ward": "General",
+      "age": 29,
+      "admissionDate": "2024-04-01",
+      "condition": "Stable",
+      "contactNumber": "9765432109"
+    },
+    {
+      "id": "1",
+      "name": "Ramesh Gupta",
+      "patientId": "PT001",
+      "ward": "ICU",
+      "age": 55,
+      "admissionDate": "2024-01-10",
+      "condition": "Critical",
+      "contactNumber": "9876543210"
+    },
+    {
+      "id": "2",
+      "name": "Sunita Verma",
+      "patientId": "PT002",
+      "ward": "General",
+      "age": 34,
+      "admissionDate": "2024-02-14",
+      "condition": "Stable",
+      "contactNumber": "9123456780"
+    },
+    {
+      "id": "3",
+      "name": "Arjun Singh",
+      "patientId": "PT003",
+      "ward": "Ortho",
+      "age": 45,
+      "admissionDate": "2024-03-05",
+      "condition": "Recovering",
+      "contactNumber": "9988776655"
+    },
+    {
+      "id": "4",
+      "name": "Meena Joshi",
+      "patientId": "PT004",
+      "ward": "ICU",
+      "age": 67,
+      "admissionDate": "2024-03-20",
+      "condition": "Critical",
+      "contactNumber": "9871234560"
+    },
+    {
+      "id": "5",
+      "name": "Vikram Nair",
+      "patientId": "PT005",
+      "ward": "General",
+      "age": 29,
+      "admissionDate": "2024-04-01",
+      "condition": "Stable",
+      "contactNumber": "9765432109"
+    },
+    {
+      "id": "6",
+      "name": "Pooja Sharma",
+      "patientId": "PT006",
+      "ward": "Ortho",
+      "age": 38,
+      "admissionDate": "2024-02-28",
+      "condition": "Recovering",
+      "contactNumber": "9654321098"
+    },
+    {
+      "id": "7",
+      "name": "Deepak Malhotra",
+      "patientId": "PT007",
+      "ward": "ICU",
+      "age": 72,
+      "admissionDate": "2024-03-12",
+      "condition": "Critical",
+      "contactNumber": "9543210987"
+    },
+    {
+      "id": "8",
+      "name": "Anjali Desai",
+      "patientId": "PT008",
+      "ward": "General",
+      "age": 25,
+      "admissionDate": "2024-04-05",
+      "condition": "Stable",
+      "contactNumber": "9432109876"
+    },
+    {
+      "name": "Suresh Pillai Test",
+      "patientId": "PT009",
+      "ward": "Ortho",
+      "age": 52,
+      "admissionDate": "2024-01-25",
+      "condition": "Recovering",
+      "contactNumber": "9321098765",
+      "id": "9"
+    },
+    {
+      "id": "10",
+      "name": "Kavita Reddy",
+      "patientId": "PT010",
+      "ward": "ICU",
+      "age": 61,
+      "admissionDate": "2024-02-10",
+      "condition": "Critical",
+      "contactNumber": "9210987654"
+    },
+    {
+      "id": "11",
+      "name": "Rohit Saxena",
+      "patientId": "PT011",
+      "ward": "General",
+      "age": 43,
+      "admissionDate": "2024-03-18",
+      "condition": "Stable",
+      "contactNumber": "9109876543"
+    },
+    {
+      "id": "12",
+      "name": "Nisha Kapoor",
+      "patientId": "PT012",
+      "ward": "Ortho",
+      "age": 31,
+      "admissionDate": "2024-04-08",
+      "condition": "Recovering",
+      "contactNumber": "9098765432"
+    },
+    {
+      "id": "13",
+      "name": "Manoj Tiwari",
+      "patientId": "PT013",
+      "ward": "ICU",
+      "age": 78,
+      "admissionDate": "2024-01-30",
+      "condition": "Critical",
+      "contactNumber": "8987654321"
+    },
+    {
+      "id": "14",
+      "name": "Rekha Iyer",
+      "patientId": "PT014",
+      "ward": "General",
+      "age": 56,
+      "admissionDate": "2024-02-20",
+      "condition": "Stable",
+      "contactNumber": "8876543210"
+    },
+    {
+      "name": "Ajay Bhatt Test",
+      "patientId": "PT015",
+      "ward": "Ortho",
+      "age": 48,
+      "admissionDate": "2024-03-25",
+      "condition": "Recovering",
+      "contactNumber": "8765432109",
+      "id": "15"
+    },
+    {
+      "name": "Mohammad Sadiq",
+      "patientId": "PT231",
+      "ward": "ICU",
+      "age": 21,
+      "admissionDate": "2026-04-13",
+      "condition": "Stable",
+      "contactNumber": "8630754089",
+      "id": "pkSLp8NJfiI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
